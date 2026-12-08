@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect width="120" height="120" fill="#10100D" />
+  <rect x="6" y="6" width="108" height="108" fill="none" stroke="#A08D74" stroke-width="1.5" />
+  <text x="60" y="70" font-family="'EB Garamond', Georgia, serif" font-size="38" font-weight="500" fill="#FCF9F2" text-anchor="middle" letter-spacing="2">NF</text>
+  <line x1="30" y1="84" x2="90" y2="84" stroke="#A08D74" stroke-width="1" />
+  <text x="60" y="96" font-family="'Inter', sans-serif" font-size="9" font-weight="500" fill="#E7DED0" text-anchor="middle" letter-spacing="3">PARFUMS</text>
+</svg>
