@@ -34,7 +34,7 @@ interface CartContextType {
 const CartContext = createContext<CartContextType | undefined>(undefined);
 
 // v2: clears legacy demo-seeded carts; new visitors always start empty
-const LOCAL_STORAGE_KEY = "nf_fragrance_bag_v2";
+const LOCAL_STORAGE_KEY = "nf_fragrance_bag_v3";
 const EMPTY_ITEMS: CartItem[] = [];
 const PERK_THRESHOLD = 5000;
 
